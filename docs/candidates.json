@@ -1,76 +1,9 @@
 {
-  "generated_at": "2026-12-21T13:24:24.209741-08:00",
+  "generated_at": "2026-12-22T11:46:37.342288-08:00",
   "timezone": "America/Los_Angeles",
   "source": "steam",
   "categories": {
-    "new_release": [
-      {
-        "id": "new_release:steam-5128700",
-        "category": "new_release",
-        "name": "JUST SHOVEL IT!",
-        "platforms": [
-          "PC"
-        ],
-        "released": "Dec 21, 2026",
-        "rawg_url": null,
-        "steam_url": "https://store.steampowered.com/app/5128700/",
-        "steam_appid": "5128700",
-        "matched_by": [
-          "Steam tag: Cleaning"
-        ],
-        "added": 1000
-      },
-      {
-        "id": "new_release:steam-5421520",
-        "category": "new_release",
-        "name": "EAT Your Way Out",
-        "platforms": [
-          "PC",
-          "Linux"
-        ],
-        "released": "Dec 21, 2026",
-        "rawg_url": null,
-        "steam_url": "https://store.steampowered.com/app/5421520/",
-        "steam_appid": "5421520",
-        "matched_by": [
-          "Steam tag: Cleaning"
-        ],
-        "added": 1000
-      },
-      {
-        "id": "new_release:steam-5497210",
-        "category": "new_release",
-        "name": "Leaf Sorter Revolution",
-        "platforms": [
-          "PC",
-          "Linux"
-        ],
-        "released": "Dec 21, 2026",
-        "rawg_url": null,
-        "steam_url": "https://store.steampowered.com/app/5497210/",
-        "steam_appid": "5497210",
-        "matched_by": [
-          "Steam tag: Cleaning"
-        ],
-        "added": 1000
-      },
-      {
-        "id": "new_release:steam-5678440",
-        "category": "new_release",
-        "name": "Snowy Day",
-        "platforms": [
-          "PC"
-        ],
-        "released": "Dec 21, 2026",
-        "rawg_url": null,
-        "steam_url": "https://store.steampowered.com/app/5678440/",
-        "steam_appid": "5678440",
-        "matched_by": [
-          "Steam tag: Cleaning"
-        ],
-        "added": 1000
-      }
-    ],
+    "new_release": [],
     "coming_soon": [
       {
         "id": "coming_soon:steam-5405870",
@@ -86,23 +19,7 @@
         "matched_by": [
           "Steam tag: Cleaning"
         ],
-        "added": 998
-      },
-      {
-        "id": "coming_soon:steam-5657000",
-        "category": "coming_soon",
-        "name": "Sort Them Monkeys",
-        "platforms": [
-          "PC"
-        ],
-        "released": "Dec 23, 2026",
-        "rawg_url": null,
-        "steam_url": "https://store.steampowered.com/app/5657000/",
-        "steam_appid": "5657000",
-        "matched_by": [
-          "Steam tag: Cleaning"
-        ],
-        "added": 998
+        "added": 999
       },
       {
         "id": "coming_soon:steam-5696360",
@@ -118,7 +35,7 @@
         "matched_by": [
           "Steam tag: Cleaning"
         ],
-        "added": 998
+        "added": 999
       },
       {
         "id": "coming_soon:steam-5695310",
@@ -135,7 +52,7 @@
           "Steam tag: Cleaning",
           "Title contains 'tidy'"
         ],
-        "added": 998
+        "added": 999
       },
       {
         "id": "coming_soon:steam-5430380",
@@ -151,7 +68,7 @@
         "matched_by": [
           "Title contains 'tidy'"
         ],
-        "added": 997
+        "added": 998
       },
       {
         "id": "coming_soon:steam-5790540",
@@ -167,7 +84,7 @@
         "matched_by": [
           "Steam tag: Cleaning"
         ],
-        "added": 996
+        "added": 997
       },
       {
         "id": "coming_soon:steam-5811170",
@@ -183,7 +100,7 @@
         "matched_by": [
           "Steam tag: Cleaning"
         ],
-        "added": 996
+        "added": 997
       },
       {
         "id": "coming_soon:steam-5625470",
@@ -197,7 +114,7 @@
         "matched_by": [
           "Steam tag: Cleaning"
         ],
-        "added": 996
+        "added": 997
       },
       {
         "id": "coming_soon:steam-5785770",
@@ -213,7 +130,7 @@
         "matched_by": [
           "Steam tag: Cleaning"
         ],
-        "added": 996
+        "added": 997
       },
       {
         "id": "coming_soon:steam-5787260",
@@ -232,7 +149,7 @@
           "Steam tag: Cleaning",
           "Title contains 'tidy'"
         ],
-        "added": 993
+        "added": 994
       },
       {
         "id": "coming_soon:steam-5792110",
@@ -248,7 +165,7 @@
         "matched_by": [
           "Steam tag: Cleaning"
         ],
-        "added": 993
+        "added": 994
       },
       {
         "id": "coming_soon:steam-5798500",
@@ -264,7 +181,7 @@
         "matched_by": [
           "Steam tag: Cleaning"
         ],
-        "added": 993
+        "added": 994
       },
       {
         "id": "coming_soon:steam-5866710",
@@ -280,7 +197,7 @@
         "matched_by": [
           "Steam tag: Cleaning"
         ],
-        "added": 993
+        "added": 994
       },
       {
         "id": "coming_soon:steam-5374380",
@@ -296,7 +213,7 @@
         "matched_by": [
           "Steam tag: Cleaning"
         ],
-        "added": 993
+        "added": 994
       },
       {
         "id": "coming_soon:steam-5698220",
@@ -312,7 +229,7 @@
         "matched_by": [
           "Steam tag: Cleaning"
         ],
-        "added": 993
+        "added": 994
       },
       {
         "id": "coming_soon:steam-5617640",
@@ -328,7 +245,7 @@
         "matched_by": [
           "Title contains 'tidy'"
         ],
-        "added": 992
+        "added": 993
       },
       {
         "id": "coming_soon:steam-5796260",
@@ -345,7 +262,7 @@
           "Steam tag: Cleaning",
           "Title contains 'tidy'"
         ],
-        "added": 990
+        "added": 991
       },
       {
         "id": "coming_soon:steam-5877630",
@@ -361,7 +278,7 @@
         "matched_by": [
           "Steam tag: Cleaning"
         ],
-        "added": 989
+        "added": 990
       },
       {
         "id": "coming_soon:steam-5619180",
@@ -377,7 +294,7 @@
         "matched_by": [
           "Steam tag: Cleaning"
         ],
-        "added": 989
+        "added": 990
       },
       {
         "id": "coming_soon:steam-5865520",
@@ -393,7 +310,39 @@
         "matched_by": [
           "Steam tag: Cleaning"
         ],
-        "added": 989
+        "added": 990
+      },
+      {
+        "id": "coming_soon:steam-5844290",
+        "category": "coming_soon",
+        "name": "Hoofwork",
+        "platforms": [
+          "PC"
+        ],
+        "released": "Jan 4, 2027",
+        "rawg_url": null,
+        "steam_url": "https://store.steampowered.com/app/5844290/",
+        "steam_appid": "5844290",
+        "matched_by": [
+          "Steam tag: Cleaning"
+        ],
+        "added": 987
+      },
+      {
+        "id": "coming_soon:steam-4876820",
+        "category": "coming_soon",
+        "name": "Joint Venture: Prison Commissary Simulator",
+        "platforms": [
+          "PC"
+        ],
+        "released": "Jan 4, 2027",
+        "rawg_url": null,
+        "steam_url": "https://store.steampowered.com/app/4876820/",
+        "steam_appid": "4876820",
+        "matched_by": [
+          "Steam tag: Cleaning"
+        ],
+        "added": 987
       },
       {
         "id": "coming_soon:steam-5706620",
@@ -410,23 +359,7 @@
           "Steam tag: Cleaning",
           "Title contains 'tidy'"
         ],
-        "added": 986
-      },
-      {
-        "id": "coming_soon:steam-4876820",
-        "category": "coming_soon",
-        "name": "Joint Venture: Prison Commissary Simulator",
-        "platforms": [
-          "PC"
-        ],
-        "released": "Jan 4, 2027",
-        "rawg_url": null,
-        "steam_url": "https://store.steampowered.com/app/4876820/",
-        "steam_appid": "4876820",
-        "matched_by": [
-          "Steam tag: Cleaning"
-        ],
-        "added": 986
+        "added": 987
       },
       {
         "id": "coming_soon:steam-4818530",
@@ -442,7 +375,7 @@
         "matched_by": [
           "Steam tag: Cleaning"
         ],
-        "added": 985
+        "added": 986
       },
       {
         "id": "coming_soon:steam-5618920",
@@ -458,7 +391,7 @@
         "matched_by": [
           "Steam tag: Cleaning"
         ],
-        "added": 985
+        "added": 986
       },
       {
         "id": "coming_soon:steam-5807440",
@@ -475,7 +408,7 @@
           "Steam tag: Cleaning",
           "Title contains 'tidy'"
         ],
-        "added": 985
+        "added": 986
       },
       {
         "id": "coming_soon:steam-5607130",
@@ -492,23 +425,23 @@
           "Steam tag: Cleaning",
           "Title contains 'tidy'"
         ],
-        "added": 985
+        "added": 986
       },
       {
-        "id": "coming_soon:steam-5258740",
+        "id": "coming_soon:steam-5541760",
         "category": "coming_soon",
-        "name": "Sweep Together",
+        "name": "Restorama",
         "platforms": [
           "PC"
         ],
         "released": "Jan 5, 2027",
         "rawg_url": null,
-        "steam_url": "https://store.steampowered.com/app/5258740/",
-        "steam_appid": "5258740",
+        "steam_url": "https://store.steampowered.com/app/5541760/",
+        "steam_appid": "5541760",
         "matched_by": [
           "Steam tag: Cleaning"
         ],
-        "added": 985
+        "added": 986
       },
       {
         "id": "coming_soon:steam-4491330",
@@ -524,7 +457,7 @@
         "matched_by": [
           "Steam tag: Cleaning"
         ],
-        "added": 984
+        "added": 985
       },
       {
         "id": "coming_soon:steam-5602570",
@@ -541,7 +474,7 @@
           "Steam tag: Cleaning",
           "Title contains 'tidy'"
         ],
-        "added": 983
+        "added": 984
       },
       {
         "id": "coming_soon:steam-5161940",
@@ -558,7 +491,7 @@
         "matched_by": [
           "Steam tag: Cleaning"
         ],
-        "added": 983
+        "added": 984
       },
       {
         "id": "coming_soon:steam-5324620",
@@ -575,7 +508,7 @@
           "Steam tag: Cleaning",
           "Title contains 'tidy'"
         ],
-        "added": 983
+        "added": 984
       },
       {
         "id": "coming_soon:steam-5600290",
@@ -591,7 +524,7 @@
         "matched_by": [
           "Steam tag: Cleaning"
         ],
-        "added": 983
+        "added": 984
       },
       {
         "id": "coming_soon:steam-5616500",
@@ -607,7 +540,23 @@
         "matched_by": [
           "Steam tag: Cleaning"
         ],
-        "added": 983
+        "added": 984
+      },
+      {
+        "id": "coming_soon:steam-5585270",
+        "category": "coming_soon",
+        "name": "One Billion Burgers Please",
+        "platforms": [
+          "PC"
+        ],
+        "released": "Jan 7, 2027",
+        "rawg_url": null,
+        "steam_url": "https://store.steampowered.com/app/5585270/",
+        "steam_appid": "5585270",
+        "matched_by": [
+          "Steam tag: Cleaning"
+        ],
+        "added": 984
       },
       {
         "id": "coming_soon:steam-5787420",
@@ -623,7 +572,7 @@
         "matched_by": [
           "Steam tag: Cleaning"
         ],
-        "added": 982
+        "added": 983
       },
       {
         "id": "coming_soon:steam-5660200",
@@ -640,7 +589,7 @@
           "Steam tag: Cleaning",
           "Title contains 'tidy'"
         ],
-        "added": 982
+        "added": 983
       },
       {
         "id": "coming_soon:steam-5646010",
@@ -656,7 +605,7 @@
         "matched_by": [
           "Steam tag: Cleaning"
         ],
-        "added": 982
+        "added": 983
       },
       {
         "id": "coming_soon:steam-3692870",
@@ -672,24 +621,23 @@
         "matched_by": [
           "Steam tag: Cleaning"
         ],
-        "added": 982
+        "added": 983
       },
       {
-        "id": "coming_soon:steam-5494070",
+        "id": "coming_soon:steam-5636160",
         "category": "coming_soon",
-        "name": "Yarn Tidy Up",
+        "name": "Holy Socks",
         "platforms": [
           "PC"
         ],
-        "released": "Jan 8, 2027",
+        "released": "Jan 11, 2027",
         "rawg_url": null,
-        "steam_url": "https://store.steampowered.com/app/5494070/",
-        "steam_appid": "5494070",
+        "steam_url": "https://store.steampowered.com/app/5636160/",
+        "steam_appid": "5636160",
         "matched_by": [
-          "Steam tag: Cleaning",
-          "Title contains 'tidy'"
+          "Steam tag: Cleaning"
         ],
-        "added": 982
+        "added": 980
       },
       {
         "id": "coming_soon:steam-5823620",
@@ -705,7 +653,7 @@
         "matched_by": [
           "Steam tag: Cleaning"
         ],
-        "added": 979
+        "added": 980
       },
       {
         "id": "coming_soon:steam-5298260",
@@ -721,7 +669,7 @@
         "matched_by": [
           "Steam tag: Cleaning"
         ],
-        "added": 979
+        "added": 980
       },
       {
         "id": "coming_soon:steam-3276990",
@@ -738,7 +686,7 @@
           "Steam tag: Cleaning",
           "Title contains 'tidy'"
         ],
-        "added": 979
+        "added": 980
       },
       {
         "id": "coming_soon:steam-5667580",
@@ -754,7 +702,7 @@
         "matched_by": [
           "Steam tag: Cleaning"
         ],
-        "added": 979
+        "added": 980
       },
       {
         "id": "coming_soon:steam-5448470",
@@ -770,7 +718,7 @@
         "matched_by": [
           "Steam tag: Cleaning"
         ],
-        "added": 979
+        "added": 980
       },
       {
         "id": "coming_soon:steam-5616330",
@@ -786,7 +734,7 @@
         "matched_by": [
           "Steam tag: Cleaning"
         ],
-        "added": 979
+        "added": 980
       },
       {
         "id": "coming_soon:steam-4716640",
@@ -803,7 +751,7 @@
         "matched_by": [
           "Steam tag: Cleaning"
         ],
-        "added": 979
+        "added": 980
       },
       {
         "id": "coming_soon:steam-5838820",
@@ -819,7 +767,7 @@
         "matched_by": [
           "Steam tag: Cleaning"
         ],
-        "added": 979
+        "added": 980
       },
       {
         "id": "coming_soon:steam-3491720",
@@ -835,7 +783,7 @@
         "matched_by": [
           "Steam tag: Cleaning"
         ],
-        "added": 978
+        "added": 979
       },
       {
         "id": "coming_soon:steam-4904440",
@@ -851,7 +799,7 @@
         "matched_by": [
           "Steam tag: Cleaning"
         ],
-        "added": 978
+        "added": 979
       },
       {
         "id": "coming_soon:steam-5858100",
@@ -868,7 +816,7 @@
         "matched_by": [
           "Steam tag: Cleaning"
         ],
-        "added": 978
+        "added": 979
       },
       {
         "id": "coming_soon:steam-5552830",
@@ -884,7 +832,7 @@
         "matched_by": [
           "Title contains 'tidy'"
         ],
-        "added": 978
+        "added": 979
       },
       {
         "id": "coming_soon:steam-5542490",
@@ -901,7 +849,7 @@
         "matched_by": [
           "Steam tag: Cleaning"
         ],
-        "added": 977
+        "added": 978
       },
       {
         "id": "coming_soon:steam-4839010",
@@ -918,7 +866,7 @@
           "Steam tag: Cleaning",
           "Title contains 'tidy'"
         ],
-        "added": 977
+        "added": 978
       },
       {
         "id": "coming_soon:steam-5514090",
@@ -934,7 +882,7 @@
         "matched_by": [
           "Steam tag: Cleaning"
         ],
-        "added": 977
+        "added": 978
       },
       {
         "id": "coming_soon:steam-5762840",
@@ -950,7 +898,7 @@
         "matched_by": [
           "Steam tag: Cleaning"
         ],
-        "added": 976
+        "added": 977
       },
       {
         "id": "coming_soon:steam-5080340",
@@ -967,7 +915,7 @@
         "matched_by": [
           "Steam tag: Cleaning"
         ],
-        "added": 976
+        "added": 977
       },
       {
         "id": "coming_soon:steam-5853780",
@@ -984,7 +932,7 @@
           "Steam tag: Cleaning",
           "Title contains 'tidy'"
         ],
-        "added": 976
+        "added": 977
       },
       {
         "id": "coming_soon:steam-5802420",
@@ -1000,7 +948,7 @@
         "matched_by": [
           "Steam tag: Cleaning"
         ],
-        "added": 976
+        "added": 977
       },
       {
         "id": "coming_soon:steam-5299980",
@@ -1017,7 +965,7 @@
         "matched_by": [
           "Steam tag: Cleaning"
         ],
-        "added": 975
+        "added": 976
       },
       {
         "id": "coming_soon:steam-5548990",
@@ -1033,23 +981,7 @@
         "matched_by": [
           "Steam tag: Cleaning"
         ],
-        "added": 975
-      },
-      {
-        "id": "coming_soon:steam-4835480",
-        "category": "coming_soon",
-        "name": "Desert Sweepers",
-        "platforms": [
-          "PC"
-        ],
-        "released": "Jan 15, 2027",
-        "rawg_url": null,
-        "steam_url": "https://store.steampowered.com/app/4835480/",
-        "steam_appid": "4835480",
-        "matched_by": [
-          "Steam tag: Cleaning"
-        ],
-        "added": 975
+        "added": 976
       }
     ],
     "on_sale": [
@@ -1345,6 +1277,25 @@
         "final_formatted": "$3.89"
       },
       {
+        "id": "on_sale:steam-3167920",
+        "category": "on_sale",
+        "name": "Low-Budget Repairs",
+        "platforms": [
+          "PC"
+        ],
+        "released": "Aug 13, 2026",
+        "rawg_url": null,
+        "steam_url": "https://store.steampowered.com/app/3167920/",
+        "steam_appid": "3167920",
+        "matched_by": [
+          "Steam tag: Cleaning"
+        ],
+        "added": 70,
+        "discount_percent": 70,
+        "initial_formatted": "$39.98",
+        "final_formatted": "$12.10"
+      },
+      {
         "id": "on_sale:steam-1644940",
         "category": "on_sale",
         "name": "Loddlenaut",
@@ -1363,25 +1314,6 @@
         "discount_percent": 70,
         "initial_formatted": "$19.99",
         "final_formatted": "$5.99"
-      },
-      {
-        "id": "on_sale:steam-3167920",
-        "category": "on_sale",
-        "name": "Low-Budget Repairs",
-        "platforms": [
-          "PC"
-        ],
-        "released": "Aug 13, 2026",
-        "rawg_url": null,
-        "steam_url": "https://store.steampowered.com/app/3167920/",
-        "steam_appid": "3167920",
-        "matched_by": [
-          "Steam tag: Cleaning"
-        ],
-        "added": 70,
-        "discount_percent": 70,
-        "initial_formatted": "$39.98",
-        "final_formatted": "$12.10"
       },
       {
         "id": "on_sale:steam-494730",
